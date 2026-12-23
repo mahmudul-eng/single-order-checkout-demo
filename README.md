@@ -2,6 +2,11 @@
 
 A small, dependency-free checkout demo with a responsive Bengali storefront and a Python HTTP API. Orders and idempotency keys are stored together in SQLite so that retries return the original order instead of creating another one.
 
+## Live Demo
+
+🚀 **Try the application here:** 
+[Padokkhep — Single-Order Checkout Demo](https://single-order-checkout-demo.onrender.com/)
+
 ## Run locally
 
 Requirements: Python 3.10 or newer. From this directory, run:
